@@ -4,7 +4,7 @@ import pandas as pd
 from common import ROOT,PROCESSED,REPORTS
 
 REPO='https://github.com/amanubhi/american-affordability-index'
-SITE='https://american-affordability-index.sunlittuna11.chatgpt.site'
+SITE='https://amanubhi.github.io/american-affordability-index/'
 
 
 def main():

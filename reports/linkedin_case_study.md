@@ -18,7 +18,7 @@ The dashboard lets users replace assumptions and inspect a separate state housin
 
 Which omitted expense would most change the affordability picture for the households you work with?
 
-Dashboard: https://american-affordability-index.sunlittuna11.chatgpt.site
+Dashboard: https://amanubhi.github.io/american-affordability-index/
 Code and methodology: https://github.com/amanubhi/american-affordability-index
 
 #DataAnalytics #SQL #Python #BusinessIntelligence
